@@ -1,5 +1,3 @@
-CREATE DATABASE AULAS
-\connect aulas
 
 -- 1. Tabela de Motoristas
 CREATE TABLE motorista (
